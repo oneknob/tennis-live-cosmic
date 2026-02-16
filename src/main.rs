@@ -211,4 +211,8 @@ fn main() -> iced::Result {
         ..Default::default()
     };
     TennisApp::run(settings)
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 95a3ad2 (Initial commit – COSMIC live‑score app (main + UI module))

@@ -1,0 +1,23 @@
+# Build output
+/target/
+
+# IDE / editor leftovers
+.idea/
+.vscode/
+*~
+*.swp
+
+# Optional: ignore Cargo.lock for libraries (keep it for binaries)
+# Cargo.lock
+# Build output
+/target/
+
+# IDE / editor leftovers
+.idea/
+.vscode/
+*~
+*.swp
+
+# Optional: ignore Cargo.lock for libraries (keep it for binaries)
+# Cargo.lock
+EOF
