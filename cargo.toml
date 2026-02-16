@@ -1,0 +1,39 @@
+[package]
+name = "tennis-live-cosmic"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+license = "MIT OR Apache-2.0"
+
+# -------------------------------------------------
+# Dependencies
+# -------------------------------------------------
+[dependencies]
+# libcosmic (the official COSMIC UI toolkit)
+cosmic = { version = "0.5", features = ["wayland"] }
+
+# Async runtime that libcosmic already bundles (tokio)
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+# HTTP client
+reqwest = { version = "0.11", features = ["json", "rustls-tls"] }
+
+# (De)serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Helper for nice time formatting (optional)
+chrono = { version = "0.4", features = ["serde"] }
+
+# -------------------------------------------------
+# Optional: make a binary that can be installed as a .deb later
+# -------------------------------------------------
+[package.metadata.deb]
+maintainer = "Your Name <you@example.com>"
+depends = "libc6 (>= 2.28)"
+section = "utils"
+priority = "optional"
+assets = [
+    ["target/release/tennis-live-cosmic", "usr/bin/", "755"],
+    ["README.md", "usr/share/doc/tennis-live-cosmic/README", "644"]
+]
